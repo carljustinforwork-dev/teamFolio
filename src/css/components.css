@@ -5,8 +5,64 @@
     color: var(--color-light-on-surface-variant);
   }
   .teamfolio-icon-button:hover { background: var(--color-light-surface-secondary); }
+  .teamfolio-icon-button:active { background: var(--color-light-surface-high); }
   .teamfolio-icon-button svg { width: 20px; height: 20px; }
+  .teamfolio-theme-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    width: 64px;
+    height: 36px;
+    padding: 4px;
+    border: 1px solid var(--color-light-outline);
+    border-radius: 999px;
+    background: var(--color-light-surface-secondary);
+    color: var(--color-light-on-surface-variant);
+    touch-action: manipulation;
+    transition: background-color 180ms var(--ease-state-change), border-color 180ms var(--ease-state-change);
+  }
+  .teamfolio-theme-toggle[data-theme="dark"] {
+    border-color: var(--color-dark-outline);
+    background: var(--color-dark-surface-high);
+    color: var(--color-dark-on-surface);
+  }
+  .teamfolio-theme-handle {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--color-light-surface);
+    box-shadow: 0 1px 3px rgb(15 23 42 / 20%);
+    will-change: transform;
+  }
+  .teamfolio-theme-icon { font-size: 17px; line-height: 1; }
   .teamfolio-mobile-menu { display: none; }
+  .teamfolio-nav-toggle {
+    position: relative;
+    flex: 0 0 auto;
+    z-index: 2;
+    touch-action: manipulation;
+    border: 1px solid var(--color-light-outline);
+    background: var(--color-light-surface);
+    box-shadow: 0 2px 8px rgb(15 23 42 / 10%);
+  }
+  .teamfolio-project-context {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-tf-sm);
+    margin: 0 0 var(--spacing-tf-lg);
+    padding: var(--spacing-tf-sm) 0;
+    color: var(--color-light-on-surface);
+  }
+  .teamfolio-project-context > :last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    line-height: 1.25;
+    font-family: var(--font-label);
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
   .teamfolio-action {
     min-height: 48px;
     padding: 12px 22px;
@@ -25,7 +81,7 @@
     border-color: var(--color-light-primary);
     background: var(--color-light-primary);
   }
-  .teamfolio-action.bg-light-primary:hover { background: #2448c6; }
+  .teamfolio-action.bg-light-primary:hover { filter: brightness(.92); }
   .teamfolio-action:hover {
     border-color: var(--color-light-primary);
     background: var(--color-light-primary);
@@ -57,8 +113,9 @@
   .teamfolio-table { max-width: 100%; overflow-x: auto; }
 }
 .teamfolio-workspace {
+  width: 100%;
   padding-inline: clamp(var(--spacing-tf-md), 3vw, var(--spacing-tf-xl));
-  padding-block: clamp(var(--spacing-tf-lg), 3vw, var(--spacing-tf-xl));
+  padding-block: clamp(var(--spacing-tf-xl), 4vw, var(--spacing-tf-2xl));
 }
 .teamfolio-auth > article {
   padding: clamp(var(--spacing-tf-lg), 4vw, var(--spacing-tf-xl));
@@ -77,8 +134,22 @@
 }
 .teamfolio-shell > div > header > :first-child .material-symbols-outlined { flex-shrink: 0; }
 .teamfolio-shell > aside nav a[aria-current="page"] {
-  box-shadow: inset 3px 0 var(--color-light-primary);
+  background: var(--color-light-primary-container);
+  color: var(--color-light-on-primary-container);
+  box-shadow: none;
 }
+.teamfolio-shell main .bg-light-surface.border.border-light-outline-variant.rounded-md
+  .bg-light-surface.border.border-light-outline-variant.rounded-md {
+  border-color: transparent;
+  background: var(--color-light-surface-low);
+}
+.teamfolio-shell main .bg-light-surface-low.border.border-light-outline-variant {
+  border-color: transparent;
+  background: var(--color-light-surface-secondary);
+}
+main h1.font-headline { font-size: clamp(2rem, 3.5vw, 2.75rem); line-height: 1.08; }
+main h2.font-headline { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.15; }
+main h3.font-title { font-size: 1.0625rem; line-height: 1.35; }
 .dark .teamfolio-action {
   border-color: var(--color-dark-on-surface);
   background: var(--color-dark-on-surface);
@@ -88,6 +159,7 @@
   border-color: var(--color-dark-primary);
   background: var(--color-dark-primary);
 }
+.dark .teamfolio-theme-handle { background: var(--color-dark-on-surface); color: var(--color-dark-background); }
 @media (min-width: 1024px) {
   .teamfolio-shell > aside {
     align-self: start;
@@ -99,29 +171,60 @@
 }
 @media (max-width: 1023px) {
   .teamfolio-nav-scrim { position: fixed; inset: 0; z-index: 35; border: 0; background: rgb(15 23 42 / 35%); }
+  .teamfolio-shell:has(> aside[data-open]) > div > header { z-index: 45; }
   .teamfolio-shell > aside { display: none; }
   .teamfolio-shell > aside[data-open] {
     display: flex; position: fixed; z-index: 40; top: 64px; left: 0; bottom: 0;
     width: min(90vw, 17rem); min-height: 0; overflow-y: auto; box-shadow: 0 8px 30px #0f172a33;
   }
   .teamfolio-mobile-menu { display: inline-grid; }
+  .teamfolio-nav-toggle { margin-inline-end: 4px; }
+  .teamfolio-project-context { margin-top: 0; }
   .teamfolio-shell > aside[data-open] { transform: translateX(0); }
   .teamfolio-shell > div { min-width: 0; }
-  .teamfolio-shell > div > header, .teamfolio-shell main { padding-inline: 16px; }
-  .teamfolio-shell > div > header [type=search] { max-width: min(30vw, 12rem); }
-  .teamfolio-shell > div > header { gap: 4px; min-width: 0; }
-  .teamfolio-shell > div > header .teamfolio-quick-controls { gap: 2px; }
-  .teamfolio-shell main { overflow-wrap: anywhere; }
+  .teamfolio-shell > div > header, .teamfolio-shell main { padding-inline: clamp(12px, 3vw, 24px); }
+  .teamfolio-shell > div > header > :first-child {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+  }
+  .teamfolio-shell > div > header [type=search] { min-width: 0; max-width: 14rem; }
+  .teamfolio-shell > div > header { gap: 8px; min-width: 0; }
+  .teamfolio-shell > div > header .teamfolio-quick-controls { gap: 4px; }
+  .teamfolio-shell main { overflow-wrap: break-word; }
   .teamfolio-data-table { min-width: 40rem; overflow-wrap: normal; }
 }
 @media (min-width: 1024px) {
+  .teamfolio-mobile-menu { display: inline-grid; }
+  .teamfolio-shell { display: grid; grid-template-columns: 16rem minmax(0, 1fr); transition: grid-template-columns 220ms var(--ease-state-change); }
+  .teamfolio-shell > aside { width: 16rem; min-width: 0; transition: opacity 180ms var(--ease-state-change); }
+  .teamfolio-shell[data-nav-collapsed] { grid-template-columns: 0 minmax(0, 1fr); }
+  .teamfolio-shell[data-nav-collapsed] > aside { width: 0; flex-basis: 0; min-width: 0; padding-inline: 0; border-color: transparent; overflow: hidden; pointer-events: none; }
   .teamfolio-nav-scrim { display: none; }
 }
 @media (max-width: 540px) {
+  .dashboard-metrics { gap: 10px; }
+  .dashboard-metrics > * { min-width: 0; padding: 16px; }
+  .student-project-overview > :first-child { display: grid; }
+  .student-project-meta { justify-content: space-between; gap: 16px; }
+  .student-project-meta > :first-child { align-items: flex-start; }
+  .student-project-meta .tabular-nums { white-space: nowrap; }
+  .review-file-header { align-items: flex-start; flex-direction: column; }
+  .review-file-header > button { width: 100%; justify-content: center; }
+  .review-filename { overflow-wrap: normal; word-break: normal; }
+  .professor-course-context { font-size: .875rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .professor-readonly-badge { display: none; }
+  .teamfolio-shell > div > header [type=search] { display: none; }
+  .teamfolio-shell > div > header .teamfolio-quick-controls > :not(.teamfolio-theme-toggle):not(:last-child) { display: none; }
   .teamfolio-project-form article { padding: var(--spacing-tf-md); }
   .teamfolio-project-form footer { display: grid; grid-template-columns: minmax(0, 1fr); }
   .teamfolio-project-form footer a { width: 100%; white-space: normal; padding-inline: var(--spacing-tf-sm); }
   .teamfolio-project-form :is(input, select, textarea) { min-width: 0; max-width: 100%; }
+}
+@media (max-width: 390px) {
+  .teamfolio-theme-toggle { width: 56px; }
+  .teamfolio-workspace { padding-inline: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }

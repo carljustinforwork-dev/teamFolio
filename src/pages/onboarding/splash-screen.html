@@ -9,42 +9,31 @@
   <script type="module" src="./splash-screen.js"></script>
   <link rel="icon" href="/favicon.svg">
 </head>
-<body class="bg-light-background text-light-on-surface font-body antialiased">
-  <main class="min-h-screen w-full bg-light-surface flex flex-col items-center justify-between px-tf-lg py-tf-2xl relative overflow-hidden">
+<body class="bg-light-background text-light-on-surface font-body antialiased splash-active">
+  <main id="splashScreen" class="splash-screen min-h-screen w-full bg-light-surface relative overflow-hidden" role="status" aria-label="Loading Teamfolio">
     <!-- Subtle soft lavender top & bottom ambient wash -->
     <div class="pointer-events-none absolute inset-x-0 top-0 h-64 bg-light-primary-container opacity-50" aria-hidden="true"></div>
 
-    <div class="w-full max-w-md flex justify-end relative z-10">
-      <a href="landing-page.html" class="inline-flex items-center gap-tf-xs px-tf-md py-tf-sm rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface-variant font-label text-label-md hover:border-light-primary hover:text-light-primary transition duration-state-change ease-state-change">
-        <span data-design-text-token="label-md">Continue to Welcome</span>
-        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
-      </a>
-    </div>
-
     <!-- Centered Brand Lockup -->
-    <section class="flex flex-col items-center text-center gap-tf-lg relative z-10 max-w-lg">
+    <section class="splash-center flex flex-col items-center text-center gap-tf-lg relative z-10 max-w-lg">
       <!-- Teamfolio Logo Mark -->
-      <div class="box w-20 h-20 rounded-md bg-light-primary flex items-center justify-center shadow-md" aria-hidden="true">
-        <svg class="w-11 h-11 text-light-on-primary" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect x="6" y="8" width="20" height="24" rx="4" fill="currentColor" fill-opacity="0.28" />
-          <rect x="12" y="6" width="22" height="26" rx="4" fill="currentColor" />
-          <path d="M18 14H28M18 19H28M18 24H24" stroke="#315DEB" stroke-width="2.4" stroke-linecap="round" />
-        </svg>
+      <div class="box splash-logo w-20 h-20 rounded-md bg-light-primary flex items-center justify-center shadow-md" aria-hidden="true">
+        <img class="w-11 h-11 text-light-on-primary" src="/assets/teamfolio-badge.png" alt="" aria-hidden="true">
       </div>
 
       <div class="flex flex-col items-center gap-tf-sm">
-        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface tracking-tight">
-          Teamfolio
+        <h1 class="splash-title font-display text-display-lg-mobile md:text-display-lg text-light-on-surface tracking-tight">
+          <span class="splash-title-part">Team</span><span class="splash-title-part">folio</span>
         </h1>
-        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+        <p class="splash-tagline font-body text-body-lg text-light-on-surface-variant text-pretty">
           Every contribution tells a story.
         </p>
       </div>
 
       <!-- Subtle animated loading indicator -->
-      <div class="flex flex-col items-center gap-tf-sm w-48 pt-tf-md" role="status" aria-label="Loading Teamfolio workspace">
-        <div class="w-full h-1.5 rounded-full bg-light-primary-container overflow-hidden">
-          <div class="h-full w-1/2 rounded-full bg-light-primary splash-bar"></div>
+      <div class="splash-loader flex flex-col items-center gap-tf-sm w-48 pt-tf-md" role="status" aria-label="Loading Teamfolio workspace">
+        <div class="progress-track w-full h-1.5 rounded-full bg-light-primary-container overflow-hidden">
+          <div class="progress-fill h-full w-full rounded-full bg-light-primary"></div>
         </div>
         <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-muted">
           Preparing your workspace...
@@ -53,7 +42,7 @@
     </section>
 
     <!-- Bottom Academic Trust Footer -->
-    <footer class="relative z-10 flex items-center gap-tf-md text-light-on-surface-muted">
+    <footer class="splash-footer relative z-10 flex items-center gap-tf-md text-light-on-surface-muted">
       <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">school</span>
       <span data-design-text-token="body-sm" class="font-body text-body-sm">
         Academic Collaboration &amp; Contribution Platform

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<title>Teamfolio</title>
+<rect width="32" height="32" rx="6" fill="#315DEB"/><g fill="white">
+  <circle cx="16" cy="9" r="3.1"/><circle cx="8.4" cy="11" r="2.7"/><circle cx="23.6" cy="11" r="2.7"/>
+  <path d="M4 21v-2a5 5 0 0 1 6.7-4.7c-.9 1.7-1.1 4.3-.9 7.5-2.3.3-4.2 0-5.8-.8Zm24 0v-2a5 5 0 0 0-6.7-4.7c.9 1.7 1.1 4.3.9 7.5 2.3.3 4.2 0 5.8-.8ZM11 17.5a5 5 0 0 1 10 0v1.3l-2.9-2.9h-5.3L11 17.5Z"/>
+  <path fill-rule="evenodd" d="M12 17h5.6l3.4 3.4V26a1 1 0 0 1-1 1h-8a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Zm1 4v1h5v-1Zm0 3v1h3v-1Z"/>
+</g>
+</svg>

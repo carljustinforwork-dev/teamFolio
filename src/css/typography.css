@@ -40,7 +40,7 @@
 
 :root {
   --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
-  --font-label: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-label: "Inter", sans-serif;
 }
 
 .font-display,
@@ -53,7 +53,12 @@
 .font-label {
   font-family: var(--font-label);
   font-weight: 600;
-  letter-spacing: 0.025em;
+  letter-spacing: -0.005em;
+}
+
+.teamfolio-action,
+.teamfolio-mark {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
 }
 
 .teamfolio-mark {

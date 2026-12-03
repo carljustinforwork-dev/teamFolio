@@ -1,16 +1,49 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html data-screen="splash-screen" data-entry="root" lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0; url=./src/pages/onboarding/splash-screen.html">
-    <title>Teamfolio</title>
-    <script type="module" src="./src/js/entry.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f2f5fc">
+    <title>Teamfolio — Academic Collaboration Platform</title>
+    <link rel="stylesheet" href="./src/css/global.css">
+    <link rel="stylesheet" href="./src/pages/onboarding/splash-screen.css">
+    <script type="module" src="./src/pages/onboarding/splash-screen.js"></script>
+    <link rel="icon" href="/favicon.svg">
   </head>
-  <body>
-    <main>
-      <p>Opening Teamfolio…</p>
-      <p><a href="./src/pages/onboarding/splash-screen.html">Open Teamfolio</a></p>
+  <body class="bg-light-background text-light-on-surface font-body antialiased splash-active">
+    <main id="splashScreen" class="splash-screen min-h-screen w-full bg-light-surface relative overflow-hidden" role="status" aria-label="Loading Teamfolio">
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-64 bg-light-primary-container opacity-50" aria-hidden="true"></div>
+
+      <section class="splash-center flex flex-col items-center text-center gap-tf-lg relative z-10 max-w-lg">
+        <div class="box splash-logo w-20 h-20 rounded-md bg-light-primary flex items-center justify-center shadow-md" aria-hidden="true">
+          <img class="w-11 h-11" src="/assets/teamfolio-badge.png" alt="" aria-hidden="true">
+        </div>
+
+        <div class="flex flex-col items-center gap-tf-sm">
+          <h1 class="splash-title font-display text-display-lg-mobile md:text-display-lg text-light-on-surface tracking-tight">
+            <span class="splash-title-part">Team</span><span class="splash-title-part">folio</span>
+          </h1>
+          <p class="splash-tagline font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Every contribution tells a story.
+          </p>
+        </div>
+
+        <div class="splash-loader flex flex-col items-center gap-tf-sm w-48 pt-tf-md" aria-label="Loading Teamfolio workspace">
+          <div class="progress-track w-full h-1.5 rounded-full bg-light-primary-container overflow-hidden" aria-hidden="true">
+            <div class="progress-fill h-full w-full rounded-full bg-light-primary"></div>
+          </div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-muted">
+            Preparing your workspace...
+          </span>
+        </div>
+      </section>
+
+      <footer class="splash-footer relative z-10 flex items-center gap-tf-md text-light-on-surface-muted">
+        <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">school</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm">
+          Academic Collaboration &amp; Contribution Platform
+        </span>
+      </footer>
     </main>
   </body>
 </html>

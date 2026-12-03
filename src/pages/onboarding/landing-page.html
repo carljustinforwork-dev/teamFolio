@@ -1,205 +1,82 @@
-<!DOCTYPE html><html data-screen="landing-page" lang="en"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html>
+<html data-screen="landing-page" lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Teamfolio — Academic project workspace</title>
-  
-
-  <link rel="stylesheet" href="../../css/global.css">
-  <link rel="stylesheet" href="./landing-page.css">
-  <script type="module" src="./landing-page.js"></script>
-  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="../../css/global.css"><link rel="stylesheet" href="./landing-page.css">
+  <script type="module" src="./landing-page.js"></script><link rel="icon" href="/favicon.svg">
 </head>
 <body class="bg-light-background text-light-on-surface font-body antialiased">
-  <div class="min-h-screen flex flex-col">
-    <!-- Top Navigation -->
-    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
-      <div class="max-w-7xl mx-auto px-tf-lg h-16 flex items-center justify-between gap-tf-md">
-        <a href="splash-screen.html" class="flex items-center gap-tf-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
-          <div class="w-9 h-9 rounded bg-light-primary flex items-center justify-center">
-            <svg class="w-5 h-5 text-light-on-primary" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect x="6" y="8" width="20" height="24" rx="4" fill="currentColor" fill-opacity="0.28" />
-              <rect x="12" y="6" width="22" height="26" rx="4" fill="currentColor" />
-              <path d="M18 14H28M18 19H28M18 24H24" stroke="#315DEB" stroke-width="2.4" stroke-linecap="round" />
-            </svg>
-          </div>
-          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Teamfolio</span>
-        </a>
+<div class="min-h-screen flex flex-col">
+  <header class="landing-header"><div class="nav-shell">
+    <a href="splash-screen.html" class="brand-link" aria-label="Teamfolio home"><span class="brand-mark" aria-hidden="true"><img class="brand-mark-image" src="/assets/teamfolio-mark.svg" alt="" aria-hidden="true"></span><span>Teamfolio</span></a>
+    <nav aria-label="Primary"><a href="#features">Features</a><a href="#preview">Workspace Preview</a><a href="#roles">For Students &amp; Faculty</a></nav>
+    <div class="nav-actions"><a href="login.html" class="button button-secondary">Log In</a><a href="signup.html" class="button button-primary">Sign Up</a></div>
+  </div></header>
+  <main>
+    <section class="landing-hero" aria-labelledby="hero-title"><div class="page-shell hero-grid">
+      <div class="hero-copy"><h1 id="hero-title">Academic projects,<br>from draft to <span class="hero-emphasis">deadline.</span></h1><p class="hero-lede">Plan milestones, submit drafts, and review feedback in one workspace built for students and faculty.</p><p class="hero-rotator" aria-live="polite"><span>One place to</span> <strong id="typed-phrase">plan every milestone.</strong><i class="typing-caret" aria-hidden="true"></i></p><div class="hero-actions"><a href="signup.html" class="button button-primary">Sign Up Free <span aria-hidden="true">↗</span></a><a href="login.html" class="button button-secondary">Log In</a></div></div>
+      <div class="hero-project"><div class="hero-media"><img src="/assets/images/student-collaboration.jpg" alt="Students collaborating around laptops"><button class="demo-play" type="button" aria-label="Watch how Teamfolio works"><span class="material-symbols-outlined" aria-hidden="true">play_arrow</span></button><div class="showreel-caption" aria-live="polite"><span id="showreel-caption">Plan milestones together</span></div></div><p class="demo-caption">Watch how Teamfolio works <span>(2–3 min)</span></p><a class="hero-preview" href="#preview"><span><small>Explore a sample project</small><strong>Smart Campus Management System</strong></span><span aria-hidden="true">↓</span></a></div>
+    </div></section>
 
-        <nav aria-label="Primary" class="hidden md:flex items-center gap-tf-xl">
-          <a href="#features" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition duration-state-change ease-state-change">Features</a>
-          <a href="#preview" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition duration-state-change ease-state-change">Workspace Preview</a>
-          <a href="#roles" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition duration-state-change ease-state-change">For Students &amp; Faculty</a>
-        </nav>
+    <section class="trust-bar" aria-labelledby="trust-title"><div class="trust-bar-inner"><div class="trust-heading"><p id="trust-title">Built for collaborative academic teams</p></div><div class="trust-marquee" tabindex="0" aria-label="Fictional academic partner logos. Focus or hover to pause."><div class="trust-track"><ul class="trust-logo-group" role="list">
+      <li class="trust-logo"><span class="logo-symbol">◆</span><span>Northbridge</span></li><li class="trust-logo"><span class="logo-symbol">✦</span><span>Meridian</span></li><li class="trust-logo"><span class="logo-symbol">✳</span><span>Aster Lab</span></li><li class="trust-logo"><span class="logo-symbol">▲</span><span>Summit Poly</span></li><li class="trust-logo"><span class="logo-symbol">⌬</span><span>Helix Research</span></li><li class="trust-logo"><span class="logo-symbol">✚</span><span>Crestview</span></li><li class="trust-logo"><span class="logo-symbol">◎</span><span>Nova Learning</span></li>
+    </ul></div></div></div></section>
 
-        <div class="flex items-center gap-tf-sm">
-          <a href="login.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-tf-md py-tf-sm min-h-10 rounded bg-light-surface text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-light-surface-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change">
-            <span data-design-text-token="label-lg">Log In</span>
-          </a>
-          <a href="signup.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="teamfolio-action inline-flex items-center justify-center px-tf-md py-tf-sm min-h-10 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change">
-            <span data-design-text-token="label-lg">Sign Up</span>
-          </a>
-        </div>
+    <section class="content-section comparison-section reveal" aria-labelledby="comparison-title"><div class="page-shell"><div class="section-heading"><span class="eyebrow">A better way to collaborate</span><h2 id="comparison-title">Old way vs new way</h2><p>Replace scattered updates with one clear record of the project.</p></div><div class="comparison-grid">
+      <article class="comparison-card old-way"><span class="card-kicker">Old way</span><h3>Project work gets scattered</h3><p>The team loses time finding the latest update.</p><ul><li>Files and decisions live across chats</li><li>Deadlines are easy to miss</li><li>It is unclear who did what</li></ul></article>
+      <article class="comparison-card new-way"><span class="card-kicker">With Teamfolio</span><h3>Everything moves together</h3><p>One shared workspace keeps the team aligned.</p><ul><li>One workspace for every draft</li><li>Clear milestones and deadlines</li><li>Contributions and feedback stay visible</li></ul></article>
+    </div></div></section>
+
+    <section id="features" class="content-section reveal" aria-labelledby="features-title"><div class="page-shell"><div class="section-heading"><span class="eyebrow">Benefits</span><h2 id="features-title">Keep every project moving</h2><p>From the first assignment to final review, everyone knows what happens next.</p></div><div class="benefit-grid">
+      <article class="benefit-card"><span class="feature-icon material-symbols-outlined" aria-hidden="true">view_kanban</span><h3>Never miss a deadline</h3><p>Break capstones and research papers into clear phases with shared deadlines.</p></article>
+      <article class="benefit-card"><span class="feature-icon material-symbols-outlined" aria-hidden="true">rate_review</span><h3>Faster, clearer feedback</h3><p>Upload drafts, receive constructive feedback, and approve final deliverables in one place.</p></article>
+      <article class="benefit-card"><span class="feature-icon material-symbols-outlined" aria-hidden="true">trending_up</span><h3>See what’s on track early</h3><p>Spot upcoming deadlines early and see how each milestone moves the team forward.</p></article>
+      <article class="benefit-card"><span class="feature-icon material-symbols-outlined" aria-hidden="true">groups</span><h3>Every teammate’s work is recognised</h3><p>Give teammates and professors a transparent, supportive record of everyone’s work.</p></article>
+    </div></div></section>
+
+    <section class="content-section how-section reveal" aria-labelledby="how-title"><div class="page-shell"><div class="section-heading"><span class="eyebrow">How it works</span><h2 id="how-title">Three steps from brief to final submission</h2></div><ol class="steps-grid"><li><span>01</span><h3>Create or join</h3><p>Create a project or join your team with an invitation code.</p></li><li><span>02</span><h3>Plan and submit</h3><p>Break the work into milestones and submit drafts.</p></li><li><span>03</span><h3>Review and finish</h3><p>Get feedback, approve deliverables, and track progress to the deadline.</p></li></ol></div></section>
+
+    <section id="preview" class="content-section preview-section reveal" aria-labelledby="preview-title"><div class="page-shell"><div class="preview-panel"><div class="preview-header"><div><span class="eyebrow">Dashboard Preview</span><h2 id="preview-title">Smart Campus Management System</h2><p>Bachelor of Science in Information Technology • Due Dec 14, 2026</p></div><div class="preview-summary"><div class="avatar-stack" aria-label="Four team members"><span>AM</span><span>SC</span><span>DR</span><span>MS</span></div><strong>68% Complete</strong></div></div><div class="preview-grid">
+      <article class="preview-card"><div><h3>Literature Review</h3><span class="status approved">Approved</span></div><p>Sarah Chen • 18 sources synthesized</p></article>
+      <article class="preview-card"><div><h3>System Design</h3><span class="status review">Needs Review</span></div><p>Alex Morgan • Architecture diagram v2</p></article>
+      <article class="preview-card"><div><h3>Development Sprint</h3><span class="status approved">On Track</span></div><p>Daniel Reyes &amp; Mia Santos • API module</p></article>
+    </div></div></div></section>
+
+    <!-- TODO: Confirm pricing and pilot availability with the Teamfolio owner before launch. -->
+    <section class="content-section pricing-section reveal" aria-labelledby="pricing-title"><div class="page-shell"><div class="section-heading"><span class="eyebrow">Pricing preview</span><h2 id="pricing-title">Start with the role you have today</h2><p>These tiers are placeholders for the academic pilot and need owner confirmation.</p></div><div class="pricing-grid">
+      <article class="pricing-card"><span class="card-kicker">Student</span><h3>Free <small>$0</small></h3><p>For submitting work and joining a team.</p><ul><li>Join with an invitation code</li><li>Upload milestone drafts</li><li>Receive review feedback</li><li>Track your own work</li></ul><a href="signup.html" class="text-link">Join as a student <span aria-hidden="true">→</span></a></article>
+      <article class="pricing-card featured"><span class="card-kicker">Team Leader</span><h3>Free <small>during academic pilot</small></h3><p>Coordinate milestones and review submissions.</p><ul><li>Create a team project</li><li>Plan milestones and due dates</li><li>Review drafts and request changes</li><li>See team contribution progress</li></ul><a href="signup.html" class="text-link">Join the academic pilot <span aria-hidden="true">→</span></a></article>
+      <article class="pricing-card"><span class="card-kicker">Faculty / Institution</span><h3>Contact us</h3><p>Follow multiple teams and track progress.</p><ul><li>Follow project milestones</li><li>View submission status</li><li>See team contribution records</li><li>Support multiple student teams</li></ul><a href="role-selection.html" class="text-link">See faculty access <span aria-hidden="true">→</span></a></article>
+    </div></div></section>
+
+    <section id="faq" class="content-section landing-faq reveal" aria-labelledby="faq-title"><div class="page-shell faq-layout"><header><span class="eyebrow">FAQ</span><h2 id="faq-title">Getting started</h2><p>Students, team leaders, and professors work from the same project record.</p></header><div class="faq-list">
+      <details name="project-faq" open><summary>Which role should I choose?</summary><p>Choose Student Member to submit your own work, Student Leader to coordinate milestones and review submissions, or Professor to follow team progress.</p></details>
+      <details name="project-faq"><summary>How do I join my team’s project?</summary><p>After completing your profile, choose Join Project and enter the invitation code from your team leader.</p></details>
+      <details name="project-faq"><summary>Where do I submit a draft?</summary><p>Open the milestone you’re working on, choose the upload action, and select your file. You can find your submission again in My Work.</p></details>
+      <details name="project-faq"><summary>What happens after I submit work?</summary><p>Your submission appears in the leader’s review queue. Your leader can approve it or request changes with feedback for your next draft.</p></details>
+    </div></div></section>
+
+    <section class="final-cta reveal" aria-labelledby="final-cta-title"><div class="page-shell"><div><span class="eyebrow">Move the project forward</span><h2 id="final-cta-title">Ready to finish your project on time?</h2><p>Create your free account and bring your team into one workspace.</p></div><a href="signup.html" class="button cta-button">Create an account <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer id="roles" class="landing-footer"><div class="page-shell footer-grid"><div class="footer-brand"><strong><img src="/assets/teamfolio-mark.svg" width="28" height="28" alt="" aria-hidden="true">Teamfolio</strong><p>— Every contribution tells a story.</p><p>© 2026 Teamfolio. Academic pilot.</p></div><nav aria-label="Footer"><a href="role-selection.html">For Students</a><a href="role-selection.html">For Professors</a><a id="privacy-policy" href="#privacy-dialog" aria-haspopup="dialog">Privacy Policy</a></nav><div class="footer-contact"><strong>Stay in the loop</strong><p><a href="mailto:carljustinforwork@gmail.com">carljustinforwork@gmail.com</a></p><form class="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Email address" autocomplete="email" required><button type="submit">Subscribe</button></form>
+  <!-- TODO: Replace these placeholder profile URLs with Teamfolio's real social profiles. -->
+  <div class="social-links" aria-label="Social media"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.3H3V21h3.5V8.3ZM4.8 3A2.1 2.1 0 1 0 4.8 7.2 2.1 2.1 0 0 0 4.8 3ZM21 13.7c0-3.8-2-5.6-4.7-5.6-2.2 0-3.2 1.2-3.7 2V8.3H9V21h3.6v-6.3c0-1.7.3-3.3 2.4-3.3 2 0 2.1 1.9 2.1 3.4V21H21v-7.3Z"/></svg></a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.7" r="1"/></svg></a><a href="https://x.com/" target="_blank" rel="noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.7l3.8 5.1L17 4h3l-6.1 7.3L20.4 20h-4.7l-4.1-5.5L6.9 20H4l6.2-7.6L4 4Zm3.2 2 9.5 12h1.5L8.7 6H7.2Z"/></svg></a></div></div></div></footer>
+
+  <dialog id="privacy-dialog" class="privacy-dialog" aria-labelledby="privacy-title">
+    <div class="privacy-dialog-surface" aria-hidden="true"></div>
+    <div class="privacy-panel">
+      <header class="privacy-header"><div><span class="eyebrow">Privacy Policy</span><h2 id="privacy-title">How Teamfolio handles your information</h2><p>Short, plain-language information for students, team leaders, and faculty.</p></div><button class="privacy-close" type="button" aria-label="Close Privacy Policy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
+      <div class="privacy-card-list">
+        <article class="privacy-card"><span>01</span><h3>What we collect</h3><p>Teamfolio stores the account, profile, project, submission, feedback, and contribution information you add to your workspace.</p></article>
+        <article class="privacy-card"><span>02</span><h3>How we use your information</h3><p>We use it to run your workspace, connect team members, show project progress, and deliver reviews and notifications.</p></article>
+        <article class="privacy-card"><span>03</span><h3>How we share information</h3><p>Project information is shown only to the students, leaders, and faculty who have access to that project. We do not sell personal information.</p></article>
+        <article class="privacy-card"><span>04</span><h3>Data retention</h3><p>We keep project records while an account or academic workspace remains active, and remove them when they are no longer needed.</p></article>
+        <article class="privacy-card"><span>05</span><h3>Your rights</h3><p>You can ask to review, correct, export, or delete your personal information, subject to academic record requirements.</p></article>
+        <article class="privacy-card"><span>06</span><h3>Contact us</h3><p>Questions about privacy can be sent to <a href="mailto:carljustinforwork@gmail.com">carljustinforwork@gmail.com</a>.</p></article>
       </div>
-    </header>
-
-    <main class="flex-1">
-      <!-- Project introduction -->
-      <section class="landing-hero bg-light-surface border-b border-light-outline-variant">
-        <div class="max-w-7xl mx-auto px-tf-lg py-tf-2xl grid grid-cols-1 lg:grid-cols-12 gap-tf-xl items-center">
-          <div class="lg:col-span-6 flex flex-col gap-tf-lg">
-            <p class="hero-category">Academic collaboration</p>
-
-            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
-              Group projects, from draft to deadline.
-            </h1>
-
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
-              Plan milestones, submit drafts, and review feedback in one workspace for students and faculty.
-            </p>
-
-            <div class="flex flex-wrap items-center gap-tf-md pt-tf-xs">
-              <a href="signup.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="teamfolio-action inline-flex items-center justify-center gap-tf-sm px-tf-lg py-tf-sm min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change">
-                <span data-design-text-token="label-lg">Sign Up Free</span>
-                <svg class="teamfolio-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
-              <a href="login.html" data-component-id="button-hero-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-tf-lg py-tf-sm min-h-11 rounded bg-light-surface text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-light-surface-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change">
-                <span data-design-text-token="label-lg">Log In</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="lg:col-span-6">
-            <div class="hero-project">
-              <img src="/assets/images/student-collaboration.jpg" alt="A group collaborating around laptops" class="hero-photo">
-              <a class="hero-preview" href="#preview">
-                <span><small>Explore a sample project</small><strong>Smart Campus Management System</strong></span>
-                <span class="material-symbols-outlined" aria-hidden="true">south</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Feature Highlights -->
-      <section id="features" class="max-w-7xl mx-auto px-tf-lg py-tf-2xl">
-        <div class="flex flex-col gap-tf-xs mb-tf-xl max-w-2xl">
-          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
-            Inside your team workspace
-          </h2>
-          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
-            Follow each milestone from the first assignment to the final review.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-tf-lg items-stretch">
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline-variant rounded-md p-tf-lg flex flex-col gap-tf-md">
-            <div class="w-10 h-10 rounded bg-light-primary-container text-light-primary flex items-center justify-center">
-              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">view_kanban</span>
-            </div>
-            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Organize milestones</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Break capstones and research papers into clear phases with shared deadlines.</p>
-          </article>
-
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline-variant rounded-md p-tf-lg flex flex-col gap-tf-md">
-            <div class="w-10 h-10 rounded bg-light-primary-container text-light-primary flex items-center justify-center">
-              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">rate_review</span>
-            </div>
-            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Share &amp; review work</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Upload drafts, receive constructive feedback, and approve final deliverables in one place.</p>
-          </article>
-
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline-variant rounded-md p-tf-lg flex flex-col gap-tf-md">
-            <div class="w-10 h-10 rounded bg-light-primary-container text-light-primary flex items-center justify-center">
-              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">trending_up</span>
-            </div>
-            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Track team progress</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Spot upcoming deadlines early and see how each milestone moves the team forward.</p>
-          </article>
-
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline-variant rounded-md p-tf-lg flex flex-col gap-tf-md">
-            <div class="w-10 h-10 rounded bg-light-primary-container text-light-primary flex items-center justify-center">
-              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">groups</span>
-            </div>
-            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Visible contributions</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Give teammates and professors a transparent, supportive record of everyone's work.</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- Live Dashboard Preview Section -->
-      <section id="preview" class="max-w-7xl mx-auto px-tf-lg pb-tf-2xl">
-        <div class="bg-light-surface border border-light-outline-variant rounded-md p-tf-lg md:p-tf-xl flex flex-col gap-tf-lg">
-          <div class="flex flex-wrap items-center justify-between gap-tf-md pb-tf-md border-b border-light-outline-variant">
-            <div class="flex flex-col gap-tf-xs">
-              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Dashboard Preview</span>
-              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Smart Campus Management System</h2>
-              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-muted">Bachelor of Science in Information Technology • Due Dec 14, 2026</p>
-            </div>
-            <div class="flex items-center gap-tf-md">
-              <div class="flex -space-x-2">
-                <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container border-2 border-light-surface flex items-center justify-center font-label text-label-md">AM</div>
-                <div class="w-9 h-9 rounded-full bg-approved-container text-on-approved-container border-2 border-light-surface flex items-center justify-center font-label text-label-md">SC</div>
-                <div class="w-9 h-9 rounded-full bg-needs-review-container text-on-needs-review-container border-2 border-light-surface flex items-center justify-center font-label text-label-md">DR</div>
-                <div class="w-9 h-9 rounded-full bg-neutral-container text-on-neutral-container border-2 border-light-surface flex items-center justify-center font-label text-label-md">MS</div>
-              </div>
-              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">68% Complete</span>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-tf-lg">
-            <div class="rounded-md bg-light-surface-low border border-light-outline-variant p-tf-md flex flex-col gap-tf-sm">
-              <div class="flex items-center justify-between gap-tf-sm">
-                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Literature Review</span>
-                <span class="inline-flex items-center gap-tf-xs px-tf-sm py-tf-xs rounded-sm bg-approved-container text-on-approved-container font-label text-label-md">
-                  <span class="w-1.5 h-1.5 rounded-full bg-approved" aria-hidden="true"></span>
-                  <span data-design-text-token="label-md">Approved</span>
-                </span>
-              </div>
-              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sarah Chen • 18 sources synthesized</p>
-            </div>
-
-            <div class="rounded-md bg-light-surface-low border border-light-outline-variant p-tf-md flex flex-col gap-tf-sm">
-              <div class="flex items-center justify-between gap-tf-sm">
-                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">System Design</span>
-                <span class="inline-flex items-center gap-tf-xs px-tf-sm py-tf-xs rounded-sm bg-needs-review-container text-on-needs-review-container font-label text-label-md">
-                  <span class="w-1.5 h-1.5 rounded-full bg-needs-review" aria-hidden="true"></span>
-                  <span data-design-text-token="label-md">Needs Review</span>
-                </span>
-              </div>
-              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Alex Morgan • Architecture diagram v2</p>
-            </div>
-
-            <div class="rounded-md bg-light-surface-low border border-light-outline-variant p-tf-md flex flex-col gap-tf-sm">
-              <div class="flex items-center justify-between gap-tf-sm">
-                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Development Sprint</span>
-                <span class="inline-flex items-center gap-tf-xs px-tf-sm py-tf-xs rounded-sm bg-approved-container text-on-approved-container font-label text-label-md">
-                  <span class="w-1.5 h-1.5 rounded-full bg-approved" aria-hidden="true"></span>
-                  <span data-design-text-token="label-md">On Track</span>
-                </span>
-              </div>
-              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Daniel Reyes &amp; Mia Santos • API module</p>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <footer id="roles" class="bg-light-surface border-t border-light-outline-variant">
-      <div class="max-w-7xl mx-auto px-tf-lg py-tf-lg flex flex-wrap items-center justify-between gap-tf-md">
-        <div class="flex items-center gap-tf-sm">
-          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Teamfolio</span>
-          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-muted">— Every contribution tells a story.</span>
-        </div>
-        <div class="flex items-center gap-tf-lg">
-          <a href="role-selection.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">For Students</a>
-          <a href="role-selection.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">For Professors</a>
-          <a href="signup.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Get Started</a>
-        </div>
-      </div>
-    </footer>
-  </div>
-
-
-</body></html>
-
+    </div>
+  </dialog>
+</div>
+</body>
+</html>

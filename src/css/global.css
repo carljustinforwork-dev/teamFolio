@@ -6,10 +6,15 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
+  html { min-width: 320px; scroll-padding-top: 5rem; background: var(--color-light-background); }
+  body { min-width: 320px; line-height: 1.5; }
+  ::selection { background: var(--color-light-primary-container); color: var(--color-light-on-primary-container); }
   :focus-visible { outline: 2px solid var(--color-light-primary); outline-offset: 2px; }
   [hidden] { display: none !important; }
   button:not(:disabled) { cursor: pointer; }
-  :is(input, textarea, select) { min-inline-size: 0; }
+  :is(input, textarea, select) { min-inline-size: 0; accent-color: var(--color-light-primary); }
+  :is(input, select, button) { min-block-size: 44px; }
+  a { text-underline-offset: .18em; }
 }
 
 .dark {
